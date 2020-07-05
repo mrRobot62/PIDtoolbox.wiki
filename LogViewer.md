@@ -60,7 +60,7 @@ Du hast auch die Möglichkeit dir die Werte für einen bestimmten Datenpunkt anz
 
 Klicke nun auf eine beliebige Stelle auf dem Graph (auf der Linie), es wird dir nun ein einem kleinen Kasten der Zeitpunkt und der Achsenwert angezeigt.
 
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_SelectDataTips.png" width="400" /><br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_SelectDataTips.png" width="400" />
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_DataTips_ON.png" width="400" /><br>
 
 ## Selektion der Logdateien
