@@ -21,7 +21,7 @@ UAVtech (Mark Spatz) stellte eine frühe Versions der PIDtoolbox auf seinem YouT
 Das Wiki enthält eine umfangreiches Benutzerhandbuch und ist gegliedert in nachfolgende Hauptbereiche:
 * **<a href="https://github.com/bw1129/PIDtoolbox/wiki/PIDtoolboxWiki_BasicSetup" target="blank">1. Basic setup</a>**
 * **<a href="https://github.com/bw1129/PIDtoolbox/wiki/PIDtoolboxWiki_LogViewer" target="blank">2. Log Viewer</a>**
-* **<a href="https://github.com/bw1129/PIDtoolbox/wiki/PIDtoolboxWiki_SpectralAnalyzer target="blank">3. Spectral Analyzer</a>**
+* **<a href="https://github.com/bw1129/PIDtoolbox/wiki/PIDtoolboxWiki_SpectralAnalyzer " target="blank">3. Spectral Analyzer</a>**
 * **<a href="https://github.com/bw1129/PIDtoolbox/wiki/PIDtoolboxWiki_PIDErrorTool" target="blank">4. PID Error Tool</a>**
 * **<a href="https://github.com/bw1129/PIDtoolbox/wiki/PIDtoolboxWiki_StepResponseTool" target="blank">5. Step Response Tool </a>**
 * **<a href="https://github.com/bw1129/PIDtoolbox/wiki/PIDtoolboxWiki_Glossar" target="blank">6. Glossar </a>**
