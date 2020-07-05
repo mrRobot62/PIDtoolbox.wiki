@@ -7,11 +7,11 @@ Sobald du ein oder zwei Logdateien über die Buttons **`select file`** geladen h
 (Beispiel zwei Logdateien geladen)
 
 Der Logviewer unterteilt sich in fünf Bereiche, die nachfolgend beschreiben werden
-* Trace-Selection
-* Log-Traces (A+B)
-* Selektion der Logdateien
-* zeitliche Begrenzungen der Log-Timing Anzeige im Log-Trace
-* Analyse-Werkzeuge
+1. [Trace-Selection](#trace-selection)
+2. Log-Traces (A+B)
+3. Selektion der Logdateien
+4. zeitliche Begrenzungen der Log-Timing Anzeige im Log-Trace
+5. Analyse-Werkzeuge
 
 ## Trace-Selection
 Hier kannst du über die Checkboxen einstellen, welche Daten im Graphen angezeigt werden sollen.
