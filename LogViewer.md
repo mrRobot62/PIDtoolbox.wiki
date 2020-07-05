@@ -40,23 +40,23 @@ Zusätzlich ist jeder Graph in zwei Bereiche unterzeilt. Den eigentlichen Datenb
 
 Motor-Werte als auch Throttle-Werte (alles prozentuale Werte) werden in diesem Graphne dargestellt (Throttle + Motor 1-4)
 
-<todo Bild einbinden>
+![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Logvierwer_ThrottleMotorGraph.png)
 
 ### Zoomen
 Es besteht die Möglichkeit in den Graphen hinein bzw hinaus zu zooomen. Bewege Deine Maus auf eine weiße Fläche und klicke mit der linken Maustaste. Der Graphe vergrößert sich genau an der Stelle an dem sich der Mauszeiger befand und nun siehst du deutlich mehr Informationen. Gleichzeitig wird ein Zoomwerkzeug (**Windows links oben** und **Mac oben rechts**) angezeigt. Hier kannst du weiter zoomen bzw, mit dem Mausrad vergrößern und verkleinern. 
 
 **Bitte beachten** Wenn man den Zoom-Modus eingeschaltet hat, muss man diesen auch wieder ausschalten (dann ist auch wieder Mauszeiter da). Das kann man tun indem man im Magnifier-Tool **kein** Werkzeug aktiviert hat. Also ein **eingeschaltetes** Werkzeug ist farblich dargestellt. Einfach nochmals darauf klick und es ist ausgeschaltet.
 
-<todo Bild einbinden>
-<todo Bild einbinden>
-
-
+![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_ON.png)
+![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_OFF.png)
 
 ### Datenpunkte
 Du hast auch die Möglichkeit dir die Werte für einen bestimmten Datenpunkt anzuzeigen. Hierzu muss der Zoom aktiviert sein. Aktiviere im Zoom-Modus <todo bild einfügen>. Sobald Du den **Data in** Modus aktiviert hast, ändert sich Dein Maus-Cursor in ein Kreuz mit weißem Innenbereich.
 
 Klicke nun auf eine beliebige Stelle auf dem Graph (auf der Linie), es wird dir nun ein einem kleinen Kasten der Zeitpunkt und der Achsenwert angezeigt.
-<todo bild einfügen>
+![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_SelectDataTips.png)
+![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_DataTips_ON.png)
+
 
 ## Selektion der Logdateien
 Buttons zum selektieren und laden von Logdatein (A+B). Sobald Du **`load & Run`** klickst werden die Daten dekodiert und dargestellt.
@@ -70,12 +70,10 @@ Typische Fehlermeldungen, wenn Du **`blackbox_decode`** nicht im Logfile-Verzeic
 Das ist eine sehr nützliche Funktion die Du für beide Logfiles einstellen kannst. Du kannst die Zeit (Start & Ende) einstellen die tatsächlich analysiert werden soll. Sehr hilfreich, wenn Du zum Beispiel die Arming-Phase/Lande-Phase ausblenden möchtest oder nur spezifische Bereiche Deines Fluges auswerten möchtest.
 
 Die Angabe ist in Sekunden
-<todo Bild einsetzen>
+![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_SelectTime02.png)
 
 ## Analyse-Werkzeuge
 Dir stehen eine Reihe von Auswertungstools zur Verfügung. Bitte beachte, das jedes Tool in einem neuen Fenster dargestellt werden und diese Fenster Dein Hauptfenster überlagen. Um wieder zurück zum Logviewer zu kommen musst du das entsprechende Analysefenster schließen.
-
-
 
 
 The log viewer is the first window you will see when running PIDtoolbox, and is the main control window for the program. After you've selected the file(s) and clicked the green load+run button, the data should begin loading. It's usually fast but will depend on the file log rate and log length (2kHz log rate is recommended). Once the data are loaded, you should see several plots showing the roll, pitch, and yaw axes for log files [A] and [B], respectively (see below). By default the plots are zoomed all the way out showing the entire duration of each flight. At the top is a list of check-boxes that turn on or off a given trace. Each plot is divided into an upper portion that shows the variables coded in degs/s, and the lower portion (separated by a horizontal line at the 100% point) plots the variables that are coded in % output, such as throttle and motor signals (if you are using RPM filters in BF4.0+ and debug mode is set to DSHOT_RPM_TELEMETRY, RPM data will be plotted in black along with each colored motor signal). Generally speaking, you should always set debug mode to GYRO_SCALED which puts scaled unfiltered gyro data in the debug variable, and is what PIDtoolbox expects. Just be aware that the debug mode you choose changes what "gyro unfiltered" means. For a list of debug modes and the data they output see Betaflight's debug mode wiki.
