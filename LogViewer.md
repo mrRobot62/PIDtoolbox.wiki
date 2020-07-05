@@ -3,8 +3,26 @@ Der LogViewer ist der Hauptfenster von PIDToolbox und von hieraus werden alle an
 
 Sobald du ein oder zwei Logdateien über die Buttons **`select file`** geladen hast und über den Button **`load + run`** importiert hast, wird dir im Hauptfenster die Logdaten als Graph angezeigt.
 
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_01.png)
+![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_Overview_Parts_.png)
 (Beispiel zwei Logdateien geladen)
+
+Der Logviewer unterteilt sich unterschiedliche fünf Bereiche, die nachfolgend beschreiben werden
+* Trace-Selection
+* Log-Traces (A+B)
+* Selektion der Logdateien
+* zeitliche Begrenzungen der Log-Timing Anzeige im Log-Trace
+* Analyse-Werkzeuge
+
+## Trace-Selection
+
+## Log-Traces
+
+## Selektion der Logdateien
+
+## zeitliche Begrenzung Log-Timing Anzeige
+
+## Analyse-Werkzeuge
+
 
 
 
