@@ -74,11 +74,8 @@ Typische Fehlermeldungen, wenn Du **`blackbox_decode`** nicht im Logfile-Verzeic
 ## zeitliche Begrenzung Log-Timing Anzeige
 Das ist eine sehr nützliche Funktion die Du für beide Logfiles einstellen kannst. Du kannst die Zeit (Start & Ende) einstellen die tatsächlich analysiert werden soll. Sehr hilfreich, wenn Du zum Beispiel die Arming-Phase/Lande-Phase ausblenden möchtest oder nur spezifische Bereiche Deines Fluges auswerten möchtest.
 
-Die Angabe ist in Sekunden
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_SelectTime02.png" width="200" />
+Die Angabe ist in Sekunden<br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_SelectTime02.png" width="400" /><br>
 
 ## Analyse-Werkzeuge
 Dir stehen eine Reihe von Auswertungstools zur Verfügung. Bitte beachte, das jedes Tool in einem neuen Fenster dargestellt werden und diese Fenster Dein Hauptfenster überlagen. Um wieder zurück zum Logviewer zu kommen musst du das entsprechende Analysefenster schließen.
-
-
-The log viewer is the first window you will see when running PIDtoolbox, and is the main control window for the program. After you've selected the file(s) and clicked the green load+run button, the data should begin loading. It's usually fast but will depend on the file log rate and log length (2kHz log rate is recommended). Once the data are loaded, you should see several plots showing the roll, pitch, and yaw axes for log files [A] and [B], respectively (see below). By default the plots are zoomed all the way out showing the entire duration of each flight. At the top is a list of check-boxes that turn on or off a given trace. Each plot is divided into an upper portion that shows the variables coded in degs/s, and the lower portion (separated by a horizontal line at the 100% point) plots the variables that are coded in % output, such as throttle and motor signals (if you are using RPM filters in BF4.0+ and debug mode is set to DSHOT_RPM_TELEMETRY, RPM data will be plotted in black along with each colored motor signal). Generally speaking, you should always set debug mode to GYRO_SCALED which puts scaled unfiltered gyro data in the debug variable, and is what PIDtoolbox expects. Just be aware that the debug mode you choose changes what "gyro unfiltered" means. For a list of debug modes and the data they output see Betaflight's debug mode wiki.
