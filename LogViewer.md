@@ -9,8 +9,8 @@ Sobald du ein oder zwei Logdateien über die Buttons **`select file`** geladen h
 Der Logviewer unterteilt sich in fünf Bereiche, die nachfolgend beschreiben werden
 1. [Trace-Selection](#trace-selection)
 2. [Log-Traces (A+B)](#log-traces)<br>
-..*[ Zoom](#zoomen)<br>
-..*[ Datenpunkte](#datenpunkte)
+...*[ Zoom](#zoomen)<br>
+...*[ Datenpunkte](#datenpunkte)
 3. [Selektion der Logdateien](#selection-der-logdateien)
 4. [zeitliche Begrenzungen der Log-Timing Anzeige im Log-Trace](#zeitliche-begrenzung-log-Timing-anzeige)
 5. [Analyse-Werkzeuge](#analyse-werkzeuge)
