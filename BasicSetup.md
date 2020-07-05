@@ -1,11 +1,20 @@
 # Basic - Setup
 
-Checkliste für die Steps die du zuerste durchführen musst
+Checkliste für die Steps die Du zuerst durchführen musst
 * <a href="https://github.com/bw1129/PIDtoolbox/releases" target="blank">PIDtoolbox</a>** downloaden und installieren
 * MATLab Runtime installieren. Diese wird bei der Erstinstallation von PIDtoolbox automatisch mit installiert. **Bitte beachte: ** Die Installation von MATLab Runtime wird einige Minuten daueren
+PIDToolbox kann **`.bbl`** und **`.bfl`** direkt lesen und decodieren. Zum Dekodieren der Logdatei wird **`blackbox_decode`** genutzt. Dieses Tool ist Bestandteil des <a href="https://github.com/bw1129/PIDtoolbox/releases" target="blank">PIDToolbox</a> Installationpackages.
+**`blackbox_decode`** ist Bestandteil der <a href="https://github.com/betaflight/blackbox-tools" target="blank">Betaflight/Cleanflight</a> Toolsets
+* **für MAC-User**: Beim Start von PIDToolbox wird **kein** Splashscreen angzeigt. Auf meinem MacBook Pro 16GB Ram, i7, dauert der start ca. 45-60sec.
+* **`blackbox_decode`** muss in jedem Verzeichnis in dem du **`.bbl/.bfl`** files ablegst ebenfalls vorhanden sein, ansonsten bekommst Du Fehlermeldung sobald du eine Logdatei laden möchtest.
+* Wir empfehlen das du 2k Logdateien erzeugst für die Auswertung. Hast du aber eine PID-Loop-Rate von 1k dann bitte auch in 1k loggen
+* Stelle in der Konfiguration deines FlightControllers **`GYRO_SCALED`** Debug-Mode ein. Hintergrund ist, PIDToolbox erwartet das die Debug-Variablen für ungefilterte und gefilterte GYRO-Werte für das Spektrogramm zur Verfügung stehen um dann dargestellt zu werden.
+Verwendest Du ab BF 4.x (**wir empfehlen Dir, dass Du die RPM-Filter für Deine Motoren aktivierst**) RPM_Filter, dann kannst du über den Debug-Mode **`DSHOT_RPM_TELEMETRY`**, dann kannst du die Motorsignale und die Drehzahldaten auswerten.
 
-**(i)** **<a href="https://github.com/bw1129/PIDtoolbox/releases" target="blank">PIDtoolbox</a>** reads **`.bbl`** or **`.bfl`** files directly by decoding them using **`blackbox_decode`** <a href="https://github.com/betaflight/blackbox-tools" target="blank">(a part of the Betaflight/Cleanflight Blackbox Tools)</a>, which is conveniently packaged within the PIDtoolbox download. Just place your **`.bbl`** or **`.bfl`** files right in the main folder where the **`PIDtoolbox`** and **`blackbox_decode`** program files are already located. The contents of this folder should not be moved. Assuming you've successfully installed Matlab Runtime (otherwise see Download instructions on the <a href="https://github.com/bw1129/PIDtoolbox" target="blank">main page</a>), click **`PIDtoolbox`** to run the program. NOTE: the Mac version does not show a "splash screen" when you run the program (an issue with Matlab for Mac), so it may seem like nothing is happening, but please be patient while it to loads.
+**Bitte beachte:** Je nachdem welchen Debug-Mode du auswählst, werden unterschiedliche Daten aufgezeichnet und in der PIDToolbox dann ggf. als Gyro-Unfiltered angezeigt.
 
-**(ii)** It is recommended to log at 2k (unless you're running 1k loop rate in which case log at 1k), because the spectrograms only go to 1k. It is not recommended to log higher than 4k. It'll run, but much slower.
+Weitere Informationen zu den BF Debug-Modes findest du hier: **<a href="https://github.com/betaflight/betaflight/wiki/Debug-Modes" target="blank">Betaflight Debug-Modi-Wiki</a>**
 
-**(iii)** It is recommended that you set debug mode to **`GYRO_SCALED`** for PIDtoolbox. This is because the program expects the debug variables to contain the unfiltered gyro data, which is used to plot the filtered vs unfiltered gyro spectrograms, and compute gyro phase latency online. If you are using RPM filter in BF4.0, PIDtoolbox v0.2+ will recognize if you have debug mode set to **`DSHOT_RPM_TELEMETRY`**, and will plot RPM data along with motor signals in the Log Viewer. Just be aware that the debug mode you choose will result in different data contained in the 'gyro unfiltered' variable. For a list of debug modes and the data contained in the debug variable, see the **<a href="https://github.com/betaflight/betaflight/wiki/Debug-Modes" target="blank">Betaflight debug modes wiki</a>**.
+Nach einer erfolgreichen Installation und starten von PIDToolbox solltest du diesen Bildschirm sehen
+
+![](images/de_wiki/PIDToolbox.png)
