@@ -3,7 +3,7 @@ Der LogViewer ist der Hauptfenster von PIDToolbox und von hieraus werden alle an
 
 Sobald du ein oder zwei Logdateien über die Buttons **`select file`** geladen hast und über den Button **`load + run`** importiert hast, wird dir im Hauptfenster die Logdaten als Graph angezeigt.
 
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_Overview_Parts.png)
+![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_Overview_Parts.png | width=400)
 (Beispiel zwei Logdateien geladen)
 
 Der Logviewer unterteilt sich in fünf Bereiche, die nachfolgend beschreiben werden
@@ -38,9 +38,10 @@ Die Y-Achse ist zeigt Deine eingestellten deg/sec. 0 bedeutet die Mittelstellung
 
 ![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_Axis_vs_throttle.png)
 
-Zusätzlich ist jeder Graph in zwei Bereiche unterzeilt. Den eigentlichen Datenbereich (oberer Graph) der ausgewählten Achse als auch den dazu korrespondierenden Throttle wert (unterer Graph). Die beiden Graphen sind mit einer Linie getrenn bei 100%.
+Zusätzlich ist jeder Graph in zwei Bereiche unterzeilt. Den eigentlichen Datenbereich (oberer Graph) der ausgewählten Achse als auch den dazu korrespondierenden Throttle-Wert (unterer Graph). Die beiden Graphen sind mit einer Linie getrennt bei 100%.
 
-Motor-Werte als auch Throttle-Werte (alles prozentuale Werte) werden in diesem Graphne dargestellt (Throttle + Motor 1-4)
+Motor-Werte als auch Throttle-Werte (alles prozentuale Werte) werden in diesem Graphne dargestellt
+(Hier im Beispiel Throttle + Motor 1-4)
 
 ![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Logvierwer_ThrottleMotorGraph.png)
 
@@ -49,8 +50,9 @@ Es besteht die Möglichkeit in den Graphen hinein bzw hinaus zu zooomen. Bewege 
 
 **Bitte beachten** Wenn man den Zoom-Modus eingeschaltet hat, muss man diesen auch wieder ausschalten (dann ist auch wieder Mauszeiter da). Das kann man tun indem man im Magnifier-Tool **kein** Werkzeug aktiviert hat. Also ein **eingeschaltetes** Werkzeug ist farblich dargestellt. Einfach nochmals darauf klick und es ist ausgeschaltet.
 
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_ON.png)
+![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_ON.png )
 ![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_OFF.png)
+(Bild 1: Zoom-aktiviert; Bild 2: Zoom-deaktiviert)
 
 ### Datenpunkte
 Du hast auch die Möglichkeit dir die Werte für einen bestimmten Datenpunkt anzuzeigen. Hierzu muss der Zoom aktiviert sein. Aktiviere im Zoom-Modus <todo bild einfügen>. Sobald Du den **Data in** Modus aktiviert hast, ändert sich Dein Maus-Cursor in ein Kreuz mit weißem Innenbereich.
