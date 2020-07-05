@@ -3,7 +3,8 @@ Der LogViewer ist der Hauptfenster von PIDToolbox und von hieraus werden alle an
 
 Sobald du ein oder zwei Logdateien über die Buttons **`select file`** geladen hast und über den Button **`load + run`** importiert hast, wird dir im Hauptfenster die Logdaten als Graph angezeigt.
 
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_Overview_Parts.png | width=400)
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_Overview_Parts.png" width="800" /><br>
+
 (Beispiel zwei Logdateien geladen)
 
 Der Logviewer unterteilt sich in fünf Bereiche, die nachfolgend beschreiben werden
@@ -36,31 +37,31 @@ Anzeige der beiden Logdateien in der Gesamtansicht. Wenn du mit der Maus auf ein
 Jeder Log-Trace ist unterteilt in ROLL / PITCH / YAW.
 Die Y-Achse ist zeigt Deine eingestellten deg/sec. 0 bedeutet die Mittelstellung Deines Gimbals. Die Y-Achse zeigt deine deg/s für diese Achse. Je nach Konfiguration Deines FC können positive Werte einen Auschlag nach links/rechts oder hoch/runter bedeuten.
 
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_Axis_vs_throttle.png)
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_Axis_vs_throttle.png" width="800" /><br>
 
 Zusätzlich ist jeder Graph in zwei Bereiche unterzeilt. Den eigentlichen Datenbereich (oberer Graph) der ausgewählten Achse als auch den dazu korrespondierenden Throttle-Wert (unterer Graph). Die beiden Graphen sind mit einer Linie getrennt bei 100%.
 
 Motor-Werte als auch Throttle-Werte (alles prozentuale Werte) werden in diesem Graphne dargestellt
 (Hier im Beispiel Throttle + Motor 1-4)
 
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Logvierwer_ThrottleMotorGraph.png)
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Logvierwer_ThrottleMotorGraph.png" width="400" /><br>
 
 ### Zoomen
 Es besteht die Möglichkeit in den Graphen hinein bzw hinaus zu zooomen. Bewege Deine Maus auf eine weiße Fläche und klicke mit der linken Maustaste. Der Graphe vergrößert sich genau an der Stelle an dem sich der Mauszeiger befand und nun siehst du deutlich mehr Informationen. Gleichzeitig wird ein Zoomwerkzeug (**Windows links oben** und **Mac oben rechts**) angezeigt. Hier kannst du weiter zoomen bzw, mit dem Mausrad vergrößern und verkleinern. 
 
 **Bitte beachten** Wenn man den Zoom-Modus eingeschaltet hat, muss man diesen auch wieder ausschalten (dann ist auch wieder Mauszeiter da). Das kann man tun indem man im Magnifier-Tool **kein** Werkzeug aktiviert hat. Also ein **eingeschaltetes** Werkzeug ist farblich dargestellt. Einfach nochmals darauf klick und es ist ausgeschaltet.
 
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_ON.png )
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_OFF.png)
-(Bild 1: Zoom-aktiviert; Bild 2: Zoom-deaktiviert)
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_ON.png" width="200" />
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_OFF.png" width="200" />
+<br>(Bild 1: Zoom-aktiviert; Bild 2: Zoom-deaktiviert)
 
 ### Datenpunkte
 Du hast auch die Möglichkeit dir die Werte für einen bestimmten Datenpunkt anzuzeigen. Hierzu muss der Zoom aktiviert sein. Aktiviere im Zoom-Modus <todo bild einfügen>. Sobald Du den **Data in** Modus aktiviert hast, ändert sich Dein Maus-Cursor in ein Kreuz mit weißem Innenbereich.
 
 Klicke nun auf eine beliebige Stelle auf dem Graph (auf der Linie), es wird dir nun ein einem kleinen Kasten der Zeitpunkt und der Achsenwert angezeigt.
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_SelectDataTips.png)
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_DataTips_ON.png)
-
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_SelectDataTips.png" width="200" />
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_DataTips_ON.png" width="200" />
+<br>
 
 ## Selektion der Logdateien
 Buttons zum selektieren und laden von Logdatein (A+B). Sobald Du **`load & Run`** klickst werden die Daten dekodiert und dargestellt.
@@ -68,13 +69,13 @@ Buttons zum selektieren und laden von Logdatein (A+B). Sobald Du **`load & Run`*
 **TIP**: Sollte beim Laden ein Fehler auftreten, liegt die Wahrscheinlichkeit sehr hoch, dass **`blackbox_decode`** nicht im dem Verzeichnis liegt, wie die zu ladende Logdatei. Sollte dieser Fehler auftreten, solltest du PIDToolbox beenden und Deine Daten korrekt sortieren. Anschließen die Applikation neu starten.
 
 Typische Fehlermeldungen, wenn Du **`blackbox_decode`** nicht im Logfile-Verzeichnis liegt.
-<todo>
+<todo Bilder einfügen>
 
 ## zeitliche Begrenzung Log-Timing Anzeige
 Das ist eine sehr nützliche Funktion die Du für beide Logfiles einstellen kannst. Du kannst die Zeit (Start & Ende) einstellen die tatsächlich analysiert werden soll. Sehr hilfreich, wenn Du zum Beispiel die Arming-Phase/Lande-Phase ausblenden möchtest oder nur spezifische Bereiche Deines Fluges auswerten möchtest.
 
 Die Angabe ist in Sekunden
-![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_SelectTime02.png)
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_SelectTime02.png" width="200" />
 
 ## Analyse-Werkzeuge
 Dir stehen eine Reihe von Auswertungstools zur Verfügung. Bitte beachte, das jedes Tool in einem neuen Fenster dargestellt werden und diese Fenster Dein Hauptfenster überlagen. Um wieder zurück zum Logviewer zu kommen musst du das entsprechende Analysefenster schließen.
