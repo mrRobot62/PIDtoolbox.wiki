@@ -17,5 +17,3 @@ Weitere Informationen zu den BF Debug-Modes findest du hier: **<a href="https://
 
 Nach einer erfolgreichen Installation und starten von PIDToolbox solltest du diesen Bildschirm sehen
 
-![](images/de_img/PIDToolbox.png)
-![](images/de_img/PIDToolbox.png)
