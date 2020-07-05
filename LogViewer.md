@@ -56,12 +56,12 @@ Es besteht die Möglichkeit in den Graphen hinein bzw hinaus zu zooomen. Bewege 
 <br>(Bild 1: Zoom-aktiviert; Bild 2: Zoom-deaktiviert)
 
 ### Datenpunkte
-Du hast auch die Möglichkeit dir die Werte für einen bestimmten Datenpunkt anzuzeigen. Hierzu muss der Zoom aktiviert sein. Aktiviere im Zoom-Modus <todo bild einfügen>. Sobald Du den **Data in** Modus aktiviert hast, ändert sich Dein Maus-Cursor in ein Kreuz mit weißem Innenbereich.
+Du hast auch die Möglichkeit dir die Werte für einen bestimmten Datenpunkt anzuzeigen. Hierzu muss der Zoom aktiviert sein. Aktiviere im Zoom-Modus <todo bild einfügen>. Sobald Du den **Data Tips** Modus aktiviert hast, ändert sich Dein Maus-Cursor in ein Kreuz mit weißem Innenbereich.
 
 Klicke nun auf eine beliebige Stelle auf dem Graph (auf der Linie), es wird dir nun ein einem kleinen Kasten der Zeitpunkt und der Achsenwert angezeigt.
 
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_SelectDataTips.png" width="400" /><br>
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_DataTips_ON.png" width="400" />
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/Zoom_DataTips_ON.png" width="400" /><br>
 
 ## Selektion der Logdateien
 Buttons zum selektieren und laden von Logdatein (A+B). Sobald Du **`load & Run`** klickst werden die Daten dekodiert und dargestellt.
