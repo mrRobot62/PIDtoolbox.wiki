@@ -6,7 +6,7 @@ Sobald du ein oder zwei Logdateien über die Buttons **`select file`** geladen h
 ![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_Overview_Parts.png)
 (Beispiel zwei Logdateien geladen)
 
-Der Logviewer unterteilt sich unterschiedliche fünf Bereiche, die nachfolgend beschreiben werden
+Der Logviewer unterteilt sich in fünf Bereiche, die nachfolgend beschreiben werden
 * Trace-Selection
 * Log-Traces (A+B)
 * Selektion der Logdateien
@@ -14,14 +14,52 @@ Der Logviewer unterteilt sich unterschiedliche fünf Bereiche, die nachfolgend b
 * Analyse-Werkzeuge
 
 ## Trace-Selection
+Hier kannst du über die Checkboxen einstellen, welche Daten im Graphen angezeigt werden sollen.
+* Gyro (prefilt) : Gyro Rowdaten. Hier siehst du, was Dein Gyro alles an den FC sendet
+* Gyro : Gyrodaten gefiltern.
+* P-Term : PID-Daten des P-Terms - sprich P-Error Werte, I-Term : I-Error, D-Term : D-Error
+* D-Term (prefilt) : D-Error Daten ungefiltert
+* F-Term : Feedforward Daten
+* Setpoint : Zielwerte die erreicht werden sollen (Also das was Du mit dem Gimbal erreichen möchtest)
+* PID-Sum : <todo>
+* PID-Error : <todo>
+* Motor 1-4 : Motordaten
+* Throttle : aktueller Throttlewert
+* All : Alles einblenden oder ausblenden
+
+Typische Auswertungen sind Gyro + P/D Term in Verbindung zum Setpoint, ggf. noch zusätzlich mit Throttle
 
 ## Log-Traces
+Anzeige der beiden Logdateien in der Gesamtansicht. Wenn du mit der Maus auf eine weiße Fläche klickst, wird dieser Graph gezoomt und groß dargestellt. Mit der Maus kannst du nun noch weiter zoomen um weitere Detaillierungen zu erkennen.
+Jeder Log-Trace ist unterteilt in ROLL / PITCH / YAW.
+Die Y-Achse ist zeigt Deine eingestellten deg/sec. 0 bedeutet die Mittelstellung Deines Gimbals. 100 / -100% entsprechen den Vollausschlägen nach links bzw. rechts. (Je nach Konfiguration kann 100% = links oder rechts sein).
+
+Zusätzlich ist jeder Graph in zwei Bereiche unterzeilt. Den eigentlichen Datenbereich (oberer Graph) der ausgewählten Achse als auch den dazu korrespondierenden Throttle wert (unterer Graph)
+
+<todo Bild einbinden>
+
+### Zoomen
+Es besteht die Möglichkeit in den Graphen hinein bzw hinaus zu zooomen. Bewege Deine Maus auf eine weiße Fläche und klicke mit der linken Maustaste. Der Graphe vergrößert sich genau an der Stelle an dem sich der Mauszeiger befand und nun siehst du deutlich mehr Informationen. Gleichzeitig wird ein Zoomwerkzeug (**Windows links oben** und **Mac oben rechts**) angezeigt. Hier kannst du weiter zoomen bzw, mit dem Mausrad vergrößern und verkleinern. 
+
+**Bitte beachten** Wenn man den Zoom-Modus eingeschaltet hat, muss man diesen auch wieder ausschalten (dann ist auch wieder Mauszeiter da). Das kann man tun indem man im Magnifier-Tool **kein** Werkzeug aktiviert hat.
+
 
 ## Selektion der Logdateien
+Buttons zum selektieren und laden von Logdatein (A+B). Sobald Du **`load & Run`** klickst werden die Daten dekodiert und dargestellt.
+
+**TIP**: Sollte beim Laden ein Fehler auftreten, liegt die Wahrscheinlichkeit sehr hoch, dass **`blackbox_decode`** nicht im dem Verzeichnis liegt, wie die zu ladende Logdatei. Sollte dieser Fehler auftreten, solltest du PIDToolbox beenden und Deine Daten korrekt sortieren. Anschließen die Applikation neu starten.
+
+Typische Fehlermeldungen, wenn Du **`blackbox_decode`** nicht im Logfile-Verzeichnis liegt.
+<todo>
 
 ## zeitliche Begrenzung Log-Timing Anzeige
+Das ist eine sehr nützliche Funktion die Du für beide Logfiles einstellen kannst. Du kannst die Zeit (Start & Ende) einstellen die tatsächlich analysiert werden soll. Sehr hilfreich, wenn Du zum Beispiel die Arming-Phase/Lande-Phase ausblenden möchtest oder nur spezifische Bereiche Deines Fluges auswerten möchtest.
+
+Die Angabe ist in Sekunden
+<todo Bild einsetzen>
 
 ## Analyse-Werkzeuge
+Dir stehen eine Reihe von Auswertungstools zur Verfügung. Bitte beachte, das jedes Tool in einem neuen Fenster dargestellt werden und diese Fenster Dein Hauptfenster überlagen. Um wieder zurück zum Logviewer zu kommen musst du das entsprechende Analysefenster schließen.
 
 
 
