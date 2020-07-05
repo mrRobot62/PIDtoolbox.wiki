@@ -36,6 +36,8 @@ Anzeige der beiden Logdateien in der Gesamtansicht. Wenn du mit der Maus auf ein
 Jeder Log-Trace ist unterteilt in ROLL / PITCH / YAW.
 Die Y-Achse ist zeigt Deine eingestellten deg/sec. 0 bedeutet die Mittelstellung Deines Gimbals. Die Y-Achse zeigt deine deg/s für diese Achse. Je nach Konfiguration Deines FC können positive Werte einen Auschlag nach links/rechts oder hoch/runter bedeuten.
 
+![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/LogViewer_Axis_vs_throttle.png)
+
 Zusätzlich ist jeder Graph in zwei Bereiche unterzeilt. Den eigentlichen Datenbereich (oberer Graph) der ausgewählten Achse als auch den dazu korrespondierenden Throttle wert (unterer Graph). Die beiden Graphen sind mit einer Linie getrenn bei 100%.
 
 Motor-Werte als auch Throttle-Werte (alles prozentuale Werte) werden in diesem Graphne dargestellt (Throttle + Motor 1-4)
