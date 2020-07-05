@@ -9,8 +9,8 @@ Sobald du ein oder zwei Logdateien über die Buttons **`select file`** geladen h
 Der Logviewer unterteilt sich in fünf Bereiche, die nachfolgend beschreiben werden
 1. [Trace-Selection](#trace-selection)
 2. [Log-Traces (A+B)](#log-traces)<br>
-...*[ Zoom](#zoomen)<br>
-...*[ Datenpunkte](#datenpunkte)
+...*[Zoom](#zoomen)<br>
+...*[Datenpunkte](#datenpunkte)
 3. [Selektion der Logdateien](#selection-der-logdateien)
 4. [zeitliche Begrenzungen der Log-Timing Anzeige im Log-Trace](#zeitliche-begrenzung-log-Timing-anzeige)
 5. [Analyse-Werkzeuge](#analyse-werkzeuge)
@@ -24,26 +24,33 @@ Hier kannst du über die Checkboxen einstellen, welche Daten im Graphen angezeig
 * F-Term : Feedforward Daten
 * Setpoint : Zielwerte die erreicht werden sollen (Also das was Du mit dem Gimbal erreichen möchtest)
 * PID-Sum : <todo>
-* PID-Error : <todo>
+* PID-Error : Fehlerwert der vom PID-Controller über P-I-D zum Zeitpunt t anliegt und zur Weiterberechnung genutzt wird
 * Motor 1-4 : Motordaten
-* Throttle : aktueller Throttlewert
+* Throttle : aktueller Throttlewert (unterer Teil des Graphen als eigenständiger Graph)
 * All : Alles einblenden oder ausblenden
 
-Typische Auswertungen sind Gyro + P/D Term in Verbindung zum Setpoint, ggf. noch zusätzlich mit Throttle
+Typische Auswertungen sind Gyro + P/D Term in Verbindung mit Setpoint. Throttle wird dir per Default im unteren Bereich angezeigt.
 
 ## Log-Traces
 Anzeige der beiden Logdateien in der Gesamtansicht. Wenn du mit der Maus auf eine weiße Fläche klickst, wird dieser Graph gezoomt und groß dargestellt. Mit der Maus kannst du nun noch weiter zoomen um weitere Detaillierungen zu erkennen.
 Jeder Log-Trace ist unterteilt in ROLL / PITCH / YAW.
-Die Y-Achse ist zeigt Deine eingestellten deg/sec. 0 bedeutet die Mittelstellung Deines Gimbals. 100 / -100% entsprechen den Vollausschlägen nach links bzw. rechts. (Je nach Konfiguration kann 100% = links oder rechts sein).
+Die Y-Achse ist zeigt Deine eingestellten deg/sec. 0 bedeutet die Mittelstellung Deines Gimbals. Die Y-Achse zeigt deine deg/s für diese Achse. Je nach Konfiguration Deines FC können positive Werte einen Auschlag nach links/rechts oder hoch/runter bedeuten.
 
-Zusätzlich ist jeder Graph in zwei Bereiche unterzeilt. Den eigentlichen Datenbereich (oberer Graph) der ausgewählten Achse als auch den dazu korrespondierenden Throttle wert (unterer Graph)
+Zusätzlich ist jeder Graph in zwei Bereiche unterzeilt. Den eigentlichen Datenbereich (oberer Graph) der ausgewählten Achse als auch den dazu korrespondierenden Throttle wert (unterer Graph). Die beiden Graphen sind mit einer Linie getrenn bei 100%.
+
+Motor-Werte als auch Throttle-Werte (alles prozentuale Werte) werden in diesem Graphne dargestellt (Throttle + Motor 1-4)
 
 <todo Bild einbinden>
 
 ### Zoomen
 Es besteht die Möglichkeit in den Graphen hinein bzw hinaus zu zooomen. Bewege Deine Maus auf eine weiße Fläche und klicke mit der linken Maustaste. Der Graphe vergrößert sich genau an der Stelle an dem sich der Mauszeiger befand und nun siehst du deutlich mehr Informationen. Gleichzeitig wird ein Zoomwerkzeug (**Windows links oben** und **Mac oben rechts**) angezeigt. Hier kannst du weiter zoomen bzw, mit dem Mausrad vergrößern und verkleinern. 
 
-**Bitte beachten** Wenn man den Zoom-Modus eingeschaltet hat, muss man diesen auch wieder ausschalten (dann ist auch wieder Mauszeiter da). Das kann man tun indem man im Magnifier-Tool **kein** Werkzeug aktiviert hat.
+**Bitte beachten** Wenn man den Zoom-Modus eingeschaltet hat, muss man diesen auch wieder ausschalten (dann ist auch wieder Mauszeiter da). Das kann man tun indem man im Magnifier-Tool **kein** Werkzeug aktiviert hat. Also ein **eingeschaltetes** Werkzeug ist farblich dargestellt. Einfach nochmals darauf klick und es ist ausgeschaltet.
+
+<todo Bild einbinden>
+<todo Bild einbinden>
+
+
 
 ### Datenpunkte
 Du hast auch die Möglichkeit dir die Werte für einen bestimmten Datenpunkt anzuzeigen. Hierzu muss der Zoom aktiviert sein. Aktiviere im Zoom-Modus <todo bild einfügen>. Sobald Du den **Data in** Modus aktiviert hast, ändert sich Dein Maus-Cursor in ein Kreuz mit weißem Innenbereich.
