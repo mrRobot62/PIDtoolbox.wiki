@@ -19,10 +19,10 @@ UAVtech (Mark Spatz) stellte eine frühe Versions der PIDtoolbox auf seinem YouT
 * **<a href="https://youtu.be/e4m1wEcc_Yk" target="blank">followup video on PIDtoolbox v0.23</a>**
 
 Das Wiki enthält eine umfangreiches Benutzerhandbuch und ist gegliedert in nachfolgende Hauptbereiche:
-* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/PIDtoolboxWiki_BasicSetup" target="blank">1. Basic setup</a>**
-* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/PIDtoolboxWiki_LogViewer" target="blank">2. Log Viewer</a>**
-* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/PIDtoolboxWiki_SpectralAnalyzer " target="blank">3. Spectral Analyzer</a>**
-* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/PIDtoolboxWiki_PIDErrorTool" target="blank">4. PID Error Tool</a>**
-* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/PIDtoolboxWiki_StepResponseTool" target="blank">5. Step Response Tool </a>**
-* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/PIDtoolboxWiki_Glossar" target="blank">6. Glossar </a>**
+* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/BasicSetup" target="blank">1. Basic setup</a>**
+* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/LogViewer" target="blank">2. Log Viewer</a>**
+* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/SpectralAnalyzer " target="blank">3. Spectral Analyzer</a>**
+* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/PIDErrorTool" target="blank">4. PID Error Tool</a>**
+* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/StepResponseTool" target="blank">5. Step Response Tool </a>**
+* **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/Glossar" target="blank">6. Glossar </a>**
 
