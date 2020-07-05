@@ -8,10 +8,12 @@ Sobald du ein oder zwei Logdateien über die Buttons **`select file`** geladen h
 
 Der Logviewer unterteilt sich in fünf Bereiche, die nachfolgend beschreiben werden
 1. [Trace-Selection](#trace-selection)
-2. Log-Traces (A+B)
-3. Selektion der Logdateien
-4. zeitliche Begrenzungen der Log-Timing Anzeige im Log-Trace
-5. Analyse-Werkzeuge
+2. [Log-Traces (A+B)](#log-traces)
+..*[Zoom](#zoomen)
+..*[Datenpunkte](#datenpunkte)
+3. [Selektion der Logdateien](#selection-der-logdateien)
+4. [zeitliche Begrenzungen der Log-Timing Anzeige im Log-Trace](#zeitliche-begrenzung-log-Timing-anzeige)
+5. [Analyse-Werkzeuge](#analyse-werkzeuge)
 
 ## Trace-Selection
 Hier kannst du über die Checkboxen einstellen, welche Daten im Graphen angezeigt werden sollen.
@@ -43,6 +45,11 @@ Es besteht die Möglichkeit in den Graphen hinein bzw hinaus zu zooomen. Bewege 
 
 **Bitte beachten** Wenn man den Zoom-Modus eingeschaltet hat, muss man diesen auch wieder ausschalten (dann ist auch wieder Mauszeiter da). Das kann man tun indem man im Magnifier-Tool **kein** Werkzeug aktiviert hat.
 
+### Datenpunkte
+Du hast auch die Möglichkeit dir die Werte für einen bestimmten Datenpunkt anzuzeigen. Hierzu muss der Zoom aktiviert sein. Aktiviere im Zoom-Modus <todo bild einfügen>. Sobald Du den **Data in** Modus aktiviert hast, ändert sich Dein Maus-Cursor in ein Kreuz mit weißem Innenbereich.
+
+Klicke nun auf eine beliebige Stelle auf dem Graph (auf der Linie), es wird dir nun ein einem kleinen Kasten der Zeitpunkt und der Achsenwert angezeigt.
+<todo bild einfügen>
 
 ## Selektion der Logdateien
 Buttons zum selektieren und laden von Logdatein (A+B). Sobald Du **`load & Run`** klickst werden die Daten dekodiert und dargestellt.
