@@ -1,14 +1,15 @@
-# Spektral-Analyse
+# Spektral-Analyse (Spectral Analyzer)
 
 Eine Sprektral-Analyse führt eine Analyse über einen spektrum an Frequenzen durch. Im Prinzip wird das Frequenzband 0-1000hz aus den Blackbox-Daten extrahiert und als 2D Graph dargestellt.
 
-Die X-Achse enthält die Frequenzen und die Y-Achse die Vibrationen. Je höher die Amplitude je höher die Vibrationen.
-
 Der Spectral-Analyzer wird über den Bunnt **`Spectral-Analyze`** aufgerufen. Nachdem das Fenster geöffnet wurde, muss im ersten Schritt eine Konfiguration (also was soll dargestellt werden) erstellt werden.
+Das Fenster gliedert sich in 4 Spalten mit je drei Graphen
+* Logfile A in Spalten 1+2 getrennt **`roll`**, **`pitch`** und **`yaw`**
+* Logfile B in Spalten 3+4 auch wieder getrennt für jede Achse.
 
 Es können beide Logdateien gleichzeitig analysiert werden.
 
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/Daniele4-Daniele5-1.png" width="800" /><br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/spectral_anaylzer_overview.png" width="800" /><br>
 
 ## Konfigurationen:
 <br>
@@ -48,3 +49,12 @@ CheckBox 2D: Anstatt einer Heatmap (3D) wird ein 2D Spektrogramm angezeigt. Oran
 
 ## X/Y Achsen
 **X-Achse** repräsentiert einen prozentualen Wert zwischen 0 und 100 für Throttle oder Motor. Siehe Auswahlbox #XAxis
+**Y-Achse** repräsentiert das Frequenzband von 0-1000hz
+
+# Auswertungsmöglichkeiten (Presets)
+## [A+B] Gyro prefilt vs Gyro
+Kann für die Analyse von Vibrationen verwendet werden. Es werden die Gyro-Rowdaten mit den gefilterten Gyro-Daten verglichen. Anhand dieses Ergebnisses können LowPass-Filter/Notch-Filter/... in BF angepasst werden.
+Ausgewertet werden zwei Logfiles (A+B)
+
+## Andere PreSets
+**Baustelle**
