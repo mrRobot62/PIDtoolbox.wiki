@@ -78,3 +78,7 @@ DTerm Fehler können kritisch sein, denn der DTerm Fehler zahlt sehr in Vibratio
 
 ## weitere Details Baustelle<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/baustellenzeichen.png" width="250" /><br>
+
+
+**PREV => <a href="https://github.com/mrRobot62/PIDtoolbox/SpectralAnalyzer" target="blank">Spektral Analyse</a>**
+**NEXT => <a href="https://github.com/mrRobot62/PIDtoolbox/wiki/StepResponseTool" target="blank">Step-Response-Tool Analyse</a>**

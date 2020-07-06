@@ -19,3 +19,5 @@ Nach einer erfolgreichen Installation und starten von PIDToolbox solltest du die
 
 ![](https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDToolbox.png)
 
+**PREV => <a href="https://github.com/mrRobot62/PIDtoolbox/Wiki-Home" target="blank">WikiHome</a>**
+**NEXT => <a href="https://github.com/mrRobot62/PIDtoolbox/wiki/SpectralAnalyzer" target="blank">Spektral Analyse</a>**
