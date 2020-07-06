@@ -43,9 +43,21 @@ CheckBox 2D: Anstatt einer Heatmap (3D) wird ein 2D Spektrogramm angezeigt. Oran
 ### fcut1, fcut2, RClim (nur interessant wenn zeitglich die Checkbox **`<100Hz`** aktiviert ist)
 **RCLim** (Einheit: deg/s) ist ein Limiter für die Berechnung des **`mean`** und **`peak`** vaues in einem Graphen. Er limitiert den zu Berechnung herangezogene RC-Eingangswert (deg/s). Beispiel: RCLim = 100, dann werden für die Berechnung nur RC-Wert bis 100deg/s verwendet
 
-**fcut1, fcut2** (Einheit Freq-Steps). In der aktuellen Version von PIDToolbox kann hier ein oberer und unterer Cuttingwert für die Berechnung des **`mean`** und **`peak`** Werteres angegeben werden. Eine Einheit entspreicht einem Frequenzbereich von 3.33hz. Default Einstellung ist fcut1 = 6 und fcut2 = 30. Folglich wird nur der Frequenzbereich von 20-100hz für die Berechnung genutzt. Die Eingabe sind Dezimalwerte. Bei einer Eingabe von 7.5 in **fcut1** wird ab 25hz gerechnet.
+**fcut1, fcut2 (Einheit Freq-Steps, default 6 + 30)**
+In der aktuellen Version von PIDToolbox kann hier ein oberer und unterer Cuttingwert für die Berechnung des **`mean`** und **`peak`** Wertes angegeben werden. Eine Einheit entspreicht einem Frequenzstep von 3.33hz (Beispiel 6 + 7 liegen 3.33hz auseinander). Default Einstellung ist fcut1 = 6 und fcut2 = 30. Folglich wird nur der Frequenzbereich von 20-100hz für die Berechnung genutzt. Die Eingabe sind Dezimalwerte. Bei einer Eingabe von z.B. 7.5 in **fcut1** wird ab 25hz gerechnet.
 
 **fcut1** und **fctu2** werden mit einer gelben gestrichelten Linie im Graphen dargestellt (nur wenn Checkbox **`<100hz`** aktiviert ist)
+
+### CheckBox <100hz
+Typischerweise wird diese Einstellung verwendet, um Propwash-Vibrationen oder Vibrationen rund um 50%-Throttle zu analysieren(z.B. bei Gyro/Pterm/PIDerror)
+
+### separate Auswahlboxen pro Spalte
+wenn kein PreSet verwendet wird, kann hier auch manuell ausgewählt werden, welche Daten man analysieren möchte.
+Diese vier Auswahlboxen werden durch PreSet (Auswahlbox oben links) automatisch gefüllt.
+
+### scale (Werte von 0.1 - 1.0, default 0.5)
+jeder Graph pro Spalte kann mit einem Skalierungsfaktor nochmals detailreicher eingestellt werden. Ein guter Wert ist 0.5, stellst du 0.1 ein siehst du eine detailreicheren Bereich aus Deinem Spektrum. 
+**Bitte beachte:** um zwei Plots miteinander zu vergleichen, sollten die Skalierungs-Faktoren gleich sein sonst kann man schnell Äpfel mit Birnen vergleichen.
 
 ## X/Y Achsen
 **X-Achse** repräsentiert einen prozentualen Wert zwischen 0 und 100 für Throttle oder Motor. Siehe Auswahlbox #XAxis
@@ -57,4 +69,12 @@ Kann für die Analyse von Vibrationen verwendet werden. Es werden die Gyro-Rowda
 Ausgewertet werden zwei Logfiles (A+B)
 
 ## Andere PreSets
+## Pterm
+Diese Spektralanalyse kann dafür gentutzt werden um PTerm-Oszillation zu erkennen. PTerm ist auch ein Indikator für den primären Fehler (aus dem PID-Controller). PTerm und PIDError sind häufig identisch
+
+## Dterm
+DTerm Fehler können kritisch sein, denn der DTerm Fehler zahlt sehr in Vibrationen ein und kann zu überhitzten Motoren und bis zur Zerstörung des ESCs sorgen.
+
+
 **Baustelle**
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/baustellenzeichen.png" width="250" /><br>
