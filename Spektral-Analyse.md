@@ -1,6 +1,6 @@
 # Spektral-Analyse
 
-Eine Sprektral-Analyse führt eine Analyse über einen spektrum an Frequenzen durch. Im Prinzip wird das Frequenzband 0-<todo>hz aus den Blackbox-Daten extrahiert und als 2D Graph dargestellt.
+Eine Sprektral-Analyse führt eine Analyse über einen spektrum an Frequenzen durch. Im Prinzip wird das Frequenzband 0-1000hz aus den Blackbox-Daten extrahiert und als 2D Graph dargestellt.
 
 Die X-Achse enthält die Frequenzen und die Y-Achse die Vibrationen. Je höher die Amplitude je höher die Vibrationen.
 
@@ -8,7 +8,9 @@ Der Spectral-Analyzer wird über den Bunnt **`Spectral-Analyze`** aufgerufen. Na
 
 Es können beide Logdateien gleichzeitig analysiert werden.
 
-Konfigurationen:
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/Daniele4-Daniele5-1.png" width="400" /><br>
+
+## Konfigurationen:
 1. Auswahlbox PreSet
 ... Diese Auswahlbox stellt typische Konfigurationen für die zu generierende Graphen da. Wenn du hier eine Pre-Set auswählst, werden automatisch die vier Auswahlboxen in der nächsten Zeile gefüllt.
 Eine typische Auswahl zur Vibrationsanalysie ist [A+B] Gyro prefilt. Die vier Auswahlboxen werden dann wie folgt gefüllt: Logfile (A) 1. Auswahl = ungefilterte Gyrodaten, 2. Auswahl gefilterte Gyrodaten 3+4 gleich für File B.
