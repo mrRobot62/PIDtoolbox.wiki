@@ -20,7 +20,12 @@ Eine typische Auswahl zur Vibrationsanalysie ist [A+B] Gyro prefilt. Die vier Au
 2. Auswahlbox %Throttle oder %Motor. (Einheit für die X-Achse)
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/spectral_Analyzer_adjust_2.png" width="400" /><br>
 ... in der Regel werden die Vibrationsfrequenzen mit %Throttle ins Verhältnis gesetzt aber dies hat einen entscheidenden Nachteil, bei Flugmanövern in denen Trottel 0% ist (z.B., bei Flips/Rolls) können trotzdem Vibrationen auftreten, diese sieht man dann nicht in der Analyse. Hier hilft die %Motor Einstellung
-3. Auswahlbox Farbgebung der Graphen im 3D (Heatmap). **`hot`** ist eine sehr angenehme und gut interpretierbare Farbgebung. **`viridis`** ist die Darstellung die auch in Plasmatree verwendet wird.
-4. Auswahlbox Smoothness - hier kann die Qualität der Graphik eingestellt werden. Je feiner, je länger dauert der Aufbau
-5. Auswahlbox Subsampling - ideal für Logdateien die klein sind. Hier liegen nicht soviele Daten vor und das sampling kann problemlos verfeinert werden (zu Lasten der Laufzeit), gleiches gilt natürlich bei großen Logdateien.
+3. Auswahlbox Farbgebung der Graphen im 3D (Heatmap). 
+... **`hot`** ist eine sehr angenehme und gut interpretierbare Farbgebung. **`viridis`** ist die Darstellung die auch in Plasmatree verwendet wird.
+4. Auswahlbox Smoothness
+... hier kann die Qualität der Graphik eingestellt werden. Je feiner, je länger dauert der Aufbau
+5. Auswahlbox Subsampling
+... ideal für Logdateien die klein sind. Hier liegen nicht soviele Daten vor und das sampling kann problemlos verfeinert werden (zu Lasten der Laufzeit), gleiches gilt natürlich bei großen Logdateien.
+
+
 CheckBox 2D: Anstatt einer Heatmap (3D) wird ein 2D Spektrogramm angezeigt. Orange für Logfile A, blau für Logfile B. Die 2D Ansicht ist eine typische Ansicht für eine FFT-Transformation eines Frequenzbandes. Die X-Achse beschreibt die Frequenz, die Y-Achse die Amplitude (der Vibration). Je höher die Amplitude, je höher die Vibration.
