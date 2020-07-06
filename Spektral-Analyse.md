@@ -20,13 +20,15 @@ Diese Auswahlbox stellt typische Konfigurationen für die zu generierende Graphe
 Eine typische Auswahl zur Vibrationsanalysie ist [A+B] Gyro prefilt. Die vier Auswahlboxen werden dann wie folgt gefüllt: Logfile (A) 1. Auswahl = ungefilterte Gyrodaten, 2. Auswahl gefilterte Gyrodaten 3+4 gleich für File B.
 2. Auswahlbox %Throttle oder %Motor. (Einheit für die X-Achse)<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/spectral_Analyzer_adjust_2.png" width="250" /><br>
-... in der Regel werden die Vibrationsfrequenzen mit %Throttle ins Verhältnis gesetzt aber dies hat einen entscheidenden Nachteil, bei Flugmanövern in denen Trottel 0% ist (z.B., bei Flips/Rolls) können trotzdem Vibrationen auftreten, diese sieht man dann nicht in der Analyse. Hier hilft die %Motor Einstellung
+in der Regel werden die Vibrationsfrequenzen mit %Throttle ins Verhältnis gesetzt aber dies hat einen entscheidenden Nachteil, bei Flugmanövern in denen Trottel 0% ist (z.B., bei Flips/Rolls) können trotzdem Vibrationen auftreten, diese sieht man dann nicht in der Analyse. Hier hilft die %Motor Einstellung
 3. Auswahlbox Farbgebung der Graphen im 3D (Heatmap)<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/spectral_Analyzer_adjust_3.png" width="250" /><br>
 **`hot`** ist eine sehr angenehme und gut interpretierbare Farbgebung. **`viridis`** ist die Darstellung die auch in Plasmatree verwendet wird.
-4. Auswahlbox Smoothness
+4. Auswahlbox Smoothness<br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/spectral_Analyzer_adjust_4.png" width="250" /><br>
 hier kann die Qualität der Graphik eingestellt werden. Je feiner, je länger dauert der Aufbau
-5. Auswahlbox Subsampling
+5. Auswahlbox Subsampling<br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/spectral_Analyzer_adjust_5.png" width="250" /><br>
 ideal für Logdateien die klein sind. Hier liegen nicht soviele Daten vor und das sampling kann problemlos verfeinert werden (zu Lasten der Laufzeit), gleiches gilt natürlich bei großen Logdateien.
 
 
