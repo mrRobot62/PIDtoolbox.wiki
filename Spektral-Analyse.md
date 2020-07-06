@@ -17,7 +17,7 @@ Es können beide Logdateien gleichzeitig analysiert werden.
 1. Auswahlbox PreSet<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/spectral_Analyzer_adjust_1.png" width="250" /><br>
 Diese Auswahlbox stellt typische Konfigurationen für die zu generierende Graphen da. Wenn du hier eine Pre-Set auswählst, werden automatisch die vier Auswahlboxen in der nächsten Zeile gefüllt.
-Eine typische Auswahl zur Vibrationsanalysie ist [A+B] Gyro prefilt. Die vier Auswahlboxen werden dann wie folgt gefüllt: Logfile (A) 1. Auswahl = ungefilterte Gyrodaten, 2. Auswahl gefilterte Gyrodaten 3+4 gleich für File B.
+Eine typische Auswahl zur Vibrationsanalysie ist [A+B] Gyro prefilt. Die vier Auswahlboxen werden dann wie folgt gefüllt: Logfile (A) 1. Auswahl = ungefilterte Gyrodaten, 2. Auswahl gefilterte Gyrodaten 3+4 entsprechend für File B.
 2. Auswahlbox %Throttle oder %Motor. (Einheit für die X-Achse)<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/spectral_Analyzer_adjust_2.png" width="250" /><br>
 in der Regel werden die Vibrationsfrequenzen mit %Throttle ins Verhältnis gesetzt aber dies hat einen entscheidenden Nachteil, bei Flugmanövern in denen Trottel 0% ist (z.B., bei Flips/Rolls) können trotzdem Vibrationen auftreten, diese sieht man dann nicht in der Analyse. Hier hilft die %Motor Einstellung
@@ -33,3 +33,4 @@ ideal für Logdateien die klein sind. Hier liegen nicht soviele Daten vor und da
 
 
 CheckBox 2D: Anstatt einer Heatmap (3D) wird ein 2D Spektrogramm angezeigt. Orange für Logfile A, blau für Logfile B. Die 2D Ansicht ist eine typische Ansicht für eine FFT-Transformation eines Frequenzbandes. Die X-Achse beschreibt die Frequenz, die Y-Achse die Amplitude (der Vibration). Je höher die Amplitude, je höher die Vibration.
+
