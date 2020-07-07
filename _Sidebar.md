@@ -1,6 +1,6 @@
 # Home
 [Readme](https://github.com/mrRobot62/PIDtoolbox)<br>
-[Home](https://github.com/mrRobot62/PIDtoolbox/wiki/Wiki-Home) <br>
+[Home](https://github.com/mrRobot62/PIDtoolbox/wiki/Home) <br>
 
 # Setup
 [Basic Setup](https://github.com/mrRobot62/PIDtoolbox/wiki/BasicSetup) <br>
