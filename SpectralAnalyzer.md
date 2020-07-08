@@ -47,6 +47,15 @@ CheckBox 2D: Anstatt einer Heatmap (3D) wird ein 2D Spektrogramm angezeigt. Oran
 In der aktuellen Version von PIDToolbox kann hier ein oberer und unterer Cuttingwert für die Berechnung des **`mean`** und **`peak`** Wertes angegeben werden. Eine Einheit entspreicht einem Frequenzstep von 3.33hz (Beispiel 6 + 7 liegen 3.33hz auseinander). Default Einstellung ist fcut1 = 6 und fcut2 = 30. Folglich wird nur der Frequenzbereich von 20-100hz für die Berechnung genutzt. Die Eingabe sind Dezimalwerte. Bei einer Eingabe von z.B. 7.5 in **fcut1** wird ab 25hz gerechnet.
 
 **fcut1** und **fctu2** werden mit einer gelben gestrichelten Linie im Graphen dargestellt (nur wenn Checkbox **`<100hz`** aktiviert ist)
+### separate Auswahlboxen pro Spalte
+wenn kein PreSet verwendet wird, kann hier auch manuell ausgewählt werden, welche Daten man analysieren möchte.
+Diese vier Auswahlboxen werden durch PreSet (Auswahlbox oben links) automatisch gefüllt.
+
+### scale (Werte von 0.1 - 1.0, default 0.5)
+jeder Graph pro Spalte kann mit einem Skalierungsfaktor nochmals detailreicher eingestellt werden. Ein guter Wert ist 0.5, stellst du 0.1 ein siehst du eine detailreicheren Bereich aus Deinem Spektrum. 
+**Bitte beachte:** um zwei Plots miteinander zu vergleichen, sollten die Skalierungs-Faktoren gleich sein sonst kann man schnell Äpfel mit Birnen vergleichen.
+
+Heatmap-Skalierung. Beachten, dass die Voreinstellung so eingestellt ist, dass ein optimal gefilterter Gyro sollte wenig bis gar keine Aktivität zeigen, mit Ausnahme eines Sub-100Hz-Bandes (Checkbox <100Hz) bezogen auf %Throttle. Dterm und Motorsignale sind typischerweise "lauter", so dass manchmal Skalenanpassungen nützlich sind, um Details zu sehen. 
 
 ### CheckBox <100hz
 Typischerweise wird diese Einstellung verwendet, um Propwash-Vibrationen oder Vibrationen rund um 50%-Throttle zu analysieren(z.B. bei Gyro/Pterm/PIDerror).
@@ -77,15 +86,6 @@ Für aussagefähige Ergebnisse muss der Debug-Mode auf GYRO-SCALED gesetzt werde
 **Faust-Regel:**: je weniger gefiltert wird, desto geringer der Phasen-Delay. Also je kleiner der angezeigte Delay, desto besser kann Propwash und anderen schwinungsiduzierder turbulenter Luft. Im Idealfall hat Dein Copter eine Gesamtlatzenzzeit von <5ms, ist abhängig von der Art und der Intensität der eingestellten Filter.
 
 
-### separate Auswahlboxen pro Spalte
-wenn kein PreSet verwendet wird, kann hier auch manuell ausgewählt werden, welche Daten man analysieren möchte.
-Diese vier Auswahlboxen werden durch PreSet (Auswahlbox oben links) automatisch gefüllt.
-
-### scale (Werte von 0.1 - 1.0, default 0.5)
-jeder Graph pro Spalte kann mit einem Skalierungsfaktor nochmals detailreicher eingestellt werden. Ein guter Wert ist 0.5, stellst du 0.1 ein siehst du eine detailreicheren Bereich aus Deinem Spektrum. 
-**Bitte beachte:** um zwei Plots miteinander zu vergleichen, sollten die Skalierungs-Faktoren gleich sein sonst kann man schnell Äpfel mit Birnen vergleichen.
-
-Heatmap-Skalierung. Beachten, dass die Voreinstellung so eingestellt ist, dass ein optimal gefilterter Gyro sollte wenig bis gar keine Aktivität zeigen, mit Ausnahme eines Sub-100Hz-Bandes (Checkbox <100Hz) bezogen auf %Throttle. Dterm und Motorsignale sind typischerweise "lauter", so dass manchmal Skalenanpassungen nützlich sind, um Details zu sehen. 
 
 ## X/Y Achsen
 **X-Achse** repräsentiert einen prozentualen Wert zwischen 0 und 100 für Throttle oder Motor. Siehe Auswahlbox #XAxis
