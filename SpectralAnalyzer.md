@@ -1,5 +1,5 @@
 # Spektral-Analyse (Spectral Analyzer)
-
+`(Stand JULY-2020)`
 Eine Sprektral-Analyse führt eine Analyse über einen spektrum an Frequenzen durch. Im Prinzip wird das Frequenzband 0-1000hz aus den Blackbox-Daten extrahiert und als 2D Graph dargestellt.
 
 Der Spectral-Analyzer wird über den Bunnt **`Spectral-Analyze`** aufgerufen. Nachdem das Fenster geöffnet wurde, muss im ersten Schritt eine Konfiguration (also was soll dargestellt werden) erstellt werden.
@@ -83,7 +83,7 @@ Diese Spektralanalyse kann dafür gentutzt werden um PTerm-Oszillation zu erkenn
 DTerm Fehler können kritisch sein, denn der DTerm Fehler zahlt sehr in Vibrationen ein und kann zu überhitzten Motoren und bis zur Zerstörung des ESCs sorgen.
 
 
-**weitere Details Baustelle folgen**<br>
+**weitere Details folgen**<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/baustellenzeichen.png" width="250" /><br>
 
 
