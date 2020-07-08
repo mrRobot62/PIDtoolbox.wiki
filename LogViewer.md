@@ -1,5 +1,5 @@
 # Log-Viewer
-`(Stand JULY-2020)`
+`(Stand JULY-2020)`<br>
 Der LogViewer ist der Hauptfenster von PIDToolbox und von hieraus werden alle anderen Fenster / Funktionien aufgerfuen.
 
 Sobald du ein oder zwei Logdateien über die Buttons **`select file`** geladen hast und über den Button **`load + run`** importiert hast, wird dir im Hauptfenster die Logdaten als Graph angezeigt.
