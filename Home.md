@@ -26,6 +26,4 @@ Das Wiki enthält eine umfangreiches Benutzerhandbuch und ist gegliedert in nach
 * **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/StepResponseTool" target="blank">5. Step Response Tool </a>**
 * **<a href="https://github.com/mrRobot62/PIDtoolbox/wiki/Glossar" target="blank">6. Glossar </a>**
 
-
-**PREV => <a href="https://github.com/mrRobot62/PIDtoolbox/" target="blank">README.md</a>**
 **NEXT => <a href="https://github.com/mrRobot62/PIDtoolbox/wiki/BasicSetup" target="blank">Basic-Setup </a>**

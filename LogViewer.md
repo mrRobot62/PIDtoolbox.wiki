@@ -79,3 +79,5 @@ Die Angabe ist in Sekunden<br>
 
 ## Analyse-Werkzeuge
 Dir stehen eine Reihe von Auswertungstools zur Verfügung. Bitte beachte, das jedes Tool in einem neuen Fenster dargestellt werden und diese Fenster Dein Hauptfenster überlagen. Um wieder zurück zum Logviewer zu kommen musst du das entsprechende Analysefenster schließen.
+
+**NEXT => <a href="https://github.com/mrRobot62/PIDtoolbox/wiki/SpectralAnalyzer" target="blank">Spektral Analyse</a>**
