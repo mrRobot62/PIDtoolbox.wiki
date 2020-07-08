@@ -49,7 +49,33 @@ In der aktuellen Version von PIDToolbox kann hier ein oberer und unterer Cutting
 **fcut1** und **fctu2** werden mit einer gelben gestrichelten Linie im Graphen dargestellt (nur wenn Checkbox **`<100hz`** aktiviert ist)
 
 ### CheckBox <100hz
-Typischerweise wird diese Einstellung verwendet, um Propwash-Vibrationen oder Vibrationen rund um 50%-Throttle zu analysieren(z.B. bei Gyro/Pterm/PIDerror)
+Typischerweise wird diese Einstellung verwendet, um Propwash-Vibrationen oder Vibrationen rund um 50%-Throttle zu analysieren(z.B. bei Gyro/Pterm/PIDerror).
+
+Sobald dieser Checkbox aktiviert wird, werden die gleichen Daten im Frequenzberech 0-100hz vergrößert angezeigt. **`fcut1`** wird durch die untere gelbe gestrichelte Line dargestellt. **`fcut2`** durch die obere gestrichtelte Linie. Der Bereich unter 20hz ist gewolltes Bewegung begzogen auf die Flugcharakteristik Deines Copters. 
+
+Alles über der 20hz (untere gelbe Linie) sind ungewollte Bewegungen, die wir nicht wollen (z.B. Vibrationen, Propwash, ...) - also alle ungewünschten Vibrationen.
+
+Als **`Daumenregel`**: alles zwischen 20-100hz sollte so wenig Bewegung zeigen wie möglich (also wenig gelb). EEin wenig ist normal zu viel deutet auf Vibrationen oder Oszillieren hin.  Es ist **nicht** empfehlenswert Deine Filter soweit in diesen Bereidh nahe an die 20hz heran einzustellen, da dies eine deutliche Phasen-Latenz hervorruft. Im linke Bild sieht man deutlich einen Spot bei rund 40hz und zeigt deutliches Oszillieren.
+
+Analysen in den <100hz Bereich, kann aber Dir aber Einblicke in Probleme mit Vibrationen und Oszillationen im Mittel-Throttle Bereich geben und könnte auch Aufschlüsse wie gut Dein Copter Propwash bewältigt.
+
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/AllanMoser-Daniele5-1.png" width="800" /><br>
+
+Ein besonderes Merkmal von PIDToolbox ist, das die meisten Diagramme zusätzliche numerische Daten als Überlagerung anzeigen. Diese dienen für eine genauere und objektivereren Vergleich zwischen unterschiedlichen Logdateien.
+Bei den Spektrogrammen siehst Du Durchschnitt (Mean) und Max-Werte (Peak), welche sich auf eine bestimmten Frequenzbereich beziehen (der zwischen den gelben Linien).
+
+Im vollen Umfang bis 1000hz werden diese beide Variablen aus dem Bereich zwischen 100-1000hz ermittelt. Dies deckt in der Regel das komplette Band von Vibrationen der meisten Copter ab.
+
+Im **`<100hz`** Modus, wird **`mean/peak`** aus den Daten zwischen 20-100hz berechnet (also den Bereich der ungewollten Bewegung/Rauschen).
+
+Zu guter letzt: Oben rechts im Fenster wird der **`Phasen-Delay`** angezeigt - getrennt nach Logfeile A+B. 
+Diese Werte berechnen sich aus den aktuellen Filtereinstellungen aus den aktuellen Logdateien.
+**Bitte beachte:** Diese Berechnung ist eine Schätzung basieren auf eine Kreuzkorrelatoins-Verzögerungstechnik und wird nur über die **Roll-Achse** berechnet (Diese Achse ist in der Regel die Achse mit den größten Modulation im RC-Eingang). Dies ist auch notwendig, denn eine Verzögerung von zwei flachen Signalen kann man nicht sehen.
+
+Für aussagefähige Ergebnisse muss der Debug-Mode auf GYRO-SCALED gesetzt werden.
+
+**Faust-Regel:**: je weniger gefiltert wird, desto geringer der Phasen-Delay. Also je kleiner der angezeigte Delay, desto besser kann Propwash und anderen schwinungsiduzierder turbulenter Luft. Im Idealfall hat Dein Copter eine Gesamtlatzenzzeit von <5ms, ist abhängig von der Art und der Intensität der eingestellten Filter.
+
 
 ### separate Auswahlboxen pro Spalte
 wenn kein PreSet verwendet wird, kann hier auch manuell ausgewählt werden, welche Daten man analysieren möchte.
@@ -64,6 +90,12 @@ Heatmap-Skalierung. Beachten, dass die Voreinstellung so eingestellt ist, dass e
 ## X/Y Achsen
 **X-Achse** repräsentiert einen prozentualen Wert zwischen 0 und 100 für Throttle oder Motor. Siehe Auswahlbox #XAxis
 **Y-Achse** repräsentiert das Frequenzband von 0-1000hz
+
+## 2D-Analyse
+**Bitte beachte**, die Spektrogramme als auch die 2D-Spektraldiagramme sind normalisiert um Logfiles unterschiedlicher länge vergleichbar zu machen. Somit ist eine Vergleichbarkeit unterschiedlicher Logdateien möglich ohne das Du Teilmengen gleicher länge auswählen muss.
+
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/Daniele4-Daniele5-3.png" width="800" /><br>
+
 
 # Auswertungsmöglichkeiten (Presets)
 ## Informationen oben rechts (estimated filter delay...)
