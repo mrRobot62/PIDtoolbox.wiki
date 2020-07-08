@@ -83,7 +83,7 @@ Diese Spektralanalyse kann dafür gentutzt werden um PTerm-Oszillation zu erkenn
 DTerm Fehler können kritisch sein, denn der DTerm Fehler zahlt sehr in Vibrationen ein und kann zu überhitzten Motoren und bis zur Zerstörung des ESCs sorgen.
 
 
-## weitere Details Baustelle<br>
+**weitere Details Baustelle folgen**<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/baustellenzeichen.png" width="250" /><br>
 
 
