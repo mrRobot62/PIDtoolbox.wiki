@@ -59,11 +59,18 @@ Diese vier Auswahlboxen werden durch PreSet (Auswahlbox oben links) automatisch 
 jeder Graph pro Spalte kann mit einem Skalierungsfaktor nochmals detailreicher eingestellt werden. Ein guter Wert ist 0.5, stellst du 0.1 ein siehst du eine detailreicheren Bereich aus Deinem Spektrum. 
 **Bitte beachte:** um zwei Plots miteinander zu vergleichen, sollten die Skalierungs-Faktoren gleich sein sonst kann man schnell Äpfel mit Birnen vergleichen.
 
+Heatmap-Skalierung. Beachten, dass die Voreinstellung so eingestellt ist, dass ein optimal gefilterter Gyro sollte wenig bis gar keine Aktivität zeigen, mit Ausnahme eines Sub-100Hz-Bandes (Checkbox <100Hz) bezogen auf %Throttle. Dterm und Motorsignale sind typischerweise "lauter", so dass manchmal Skalenanpassungen nützlich sind, um Details zu sehen. 
+
 ## X/Y Achsen
 **X-Achse** repräsentiert einen prozentualen Wert zwischen 0 und 100 für Throttle oder Motor. Siehe Auswahlbox #XAxis
 **Y-Achse** repräsentiert das Frequenzband von 0-1000hz
 
 # Auswertungsmöglichkeiten (Presets)
+## Informationen oben rechts (estimated filter delay...)
+Anzeige für Logfie A+B. Geschätzte Phasenverzögerung basierend auf Kreuzkorrelationstechnik.
+Die Schätzung ist am zuverlässigsten bei ausreichender Stick-Eingabe, um Gyro und Dterm zu modulieren.
+Erfordert auch, dass Betaflight Debug-Mode auf ''GYRO_SCALED'' gesetzt ist.
+
 ## [A+B] Gyro prefilt vs Gyro
 Kann für die Analyse von Vibrationen verwendet werden. Es werden die Gyro-Rowdaten mit den gefilterten Gyro-Daten verglichen. Anhand dieses Ergebnisses können LowPass-Filter/Notch-Filter/... in BF angepasst werden.
 Ausgewertet werden zwei Logfiles (A+B)
@@ -80,5 +87,5 @@ DTerm Fehler können kritisch sein, denn der DTerm Fehler zahlt sehr in Vibratio
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/baustellenzeichen.png" width="250" /><br>
 
 
-**PREV => <a href="https://github.com/mrRobot62/PIDtoolbox/BasicSetup" target="blank">Basic-Setup</a>**
+**PREV => <a href="https://github.com/mrRobot62/PIDtoolbox/wiki/BasicSetup" target="blank">Basic-Setup</a>**
 **NEXT => <a href="https://github.com/mrRobot62/PIDtoolbox/wiki/StepResponseTool" target="blank">Step-Response-Tool Analyse</a>**
