@@ -1,4 +1,4 @@
-# PID Eror Tool
+# PID Error Tool
 Der PID-Error (PID-Fehler) ist die Differenz zwischen der Eingabe(also das was der Copter tun soll) und der Ausgabe(also das was er tatsächlicht tut).
 
 Der Eingang, auch Sollwert genannt, wir durch Deine Gimbals definiert und das was aus dem Empfänger im Copter ausgegeben wird. Die Einheit des Sollwertes ist im allgemeine deg/sec (Grad pro Sekunde). Also wie schnell soll sich Dein Copter in der Sekunde drehen.
