@@ -34,6 +34,8 @@ Tendenziell führt ein größerer Gimbal-Ausschlag auch zu einem höheren PID-Er
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung_Stick_deflection
 .png" width="400" /><br>
 
+
+
 ## weitere Details Baustelle<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/baustellenzeichen.png" width="250" /><br>
 
