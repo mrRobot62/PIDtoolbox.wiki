@@ -19,7 +19,7 @@ Ist dieser aktiviert werden ausschließlich Gimbal-Stickbewegungen die unter 100
 ## Graph - PID Error Verteilung
 Die Linken Graphen zeigen die Verteilung des PID-Erros (getrennt nach den Achsen), die orangene Linie repräsentiert das Logfile und die blaue Linie repräsentiert das Logfile B.
 
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung1.png" width="400" /><br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung1.png" width="600" /><br>
 
 Um es kurz zu sagen, je **schmaler (enger) die Kurve umso besser** ist es.
 
@@ -31,7 +31,7 @@ Eine andere Möglichkeit über diese Verteilung nachzudenken ist, siehst du im n
 
 Du siehst das diese Werter als normalisierter summierter Graph der PID-Error-Spur (lila) dargestellt ist.
 
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/PIDerrorDistEG.png" width="400" /><br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/PIDerrorDistEG.png" width="600" /><br>
 
 
 ## Graph - PID Error - Verteilung bezogen auf den Input
@@ -39,7 +39,7 @@ Die rechten Graphen zeigt Dir den Durchschnitt (mean) des absoluten PID-Errors �
 
 Tendenziell führt ein größerer Gimbal-Ausschlag auch zu einem höheren PID-Error, was insbesondere bei Snap-Flips/Snap-Rolls zu erwarten ist. In solchen Fällen eilt der Sollwert dem Gyro-Output schnell voraus.
 
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung_Stick_deflection.png" width="400" /><br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung_Stick_deflection.png" width="600" /><br>
 
 
 https://github.com/bw1129/PIDtoolbox/raw/master/
