@@ -7,7 +7,7 @@ Der Ausgang ist das was der Gyro bezogen auf die tatsächliche Bewegung an den F
 
 Das macht die PID-Analyse zu einem guten Werkzeug umd die Leistung deines Copters zu bewerten.
 
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_overview.png" width="600" /><br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_overview.png" width="800" /><br>
 
 Sobald Du im LogViewer den Button **`PID-Error Tool`** klickst wird ein neues Fenster geöffnet und es werden unmittel die Daten in für jede Achse in zwei unterschiedlichen Graphen angezeigt.
 
@@ -31,6 +31,8 @@ Die 'p'-Statistik stellt die Wahrscheinlichkeit dar, dass die beobachtete Differ
 Die rechten Graphen zeigt Dir den Durchschnitt (mean) des absoluten PID-Errors über verschiedene Stick-Werte (Also INPUT). Die Motivation für eine Analyse ist, es die Abhängigkeit zwische Input Wert (Gimbal-Stick Bewegung (RCCommand)) und den daraus resultierenden PID-Error zu erkennen. Verwendet wird der absolute Wert des PID-Fehlers, weil sonst der Durchschnitt immer ~Null wäre. 
 
 Tendenziell führt ein größerer Gimbal-Ausschlag auch zu einem höheren PID-Error, was insbesondere bei Snap-Flips/Snap-Rolls zu erwarten ist. In solchen Fällen eilt der Sollwert dem Gyro-Output schnell voraus.
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung_Stick_deflection
+.png" width="400" /><br>
 
 ## weitere Details Baustelle<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/baustellenzeichen.png" width="250" /><br>
