@@ -32,10 +32,6 @@ Die rechten Graphen zeigt Dir den Durchschnitt (mean) des absoluten PID-Errors �
 
 Tendenziell führt ein größerer Gimbal-Ausschlag auch zu einem höheren PID-Error, was insbesondere bei Snap-Flips/Snap-Rolls zu erwarten ist. In solchen Fällen eilt der Sollwert dem Gyro-Output schnell voraus.
 
-
-
-
-
 ## weitere Details Baustelle<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/baustellenzeichen.png" width="250" /><br>
 
