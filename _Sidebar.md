@@ -8,3 +8,5 @@
 # Analyse
 [Log Viewer](https://github.com/mrRobot62/PIDtoolbox/wiki/LogViewer) <br>
 [Spektral Analyse](https://github.com/mrRobot62/PIDtoolbox/wiki/SpectralAnalyzer) <br>
+[PID Error Tool](https://github.com/mrRobot62/PIDtoolbox/wiki/PIDErrorTool) <br>
+
