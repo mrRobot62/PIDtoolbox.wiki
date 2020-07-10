@@ -7,7 +7,7 @@ Der Ausgang ist das was der Gyro bezogen auf die tatsächliche Bewegung an den F
 
 Das macht die PID-Analyse zu einem guten Werkzeug umd die Leistung deines Copters zu bewerten.
 
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_overview.png" width="250" /><br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_overview.png" width="600" /><br>
 
 Sobald Du im LogViewer den Button **`PID-Error Tool`** klickst wird ein neues Fenster geöffnet und es werden unmittel die Daten in für jede Achse in zwei unterschiedlichen Graphen angezeigt.
 
@@ -19,7 +19,7 @@ Ist dieser aktiviert werden ausschließlich Gimbal-Stickbewegungen die unter 100
 ## Graph - PID Error Verteilung
 Die Linken Graphen zeigen die Verteilung des PID-Erros (getrennt nach den Achsen), die orangene Linie repräsentiert das Logfile und die blaue Linie repräsentiert das Logfile B.
 
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung1.png" width="250" /><br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung1.png" width="400" /><br>
 
 Um es kurz zu sagen, je **schmaler (enger) die Kurve umso besser ** ist es.
 
