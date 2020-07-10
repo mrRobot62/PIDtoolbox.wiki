@@ -27,6 +27,13 @@ In jedem der drei Achsen-Graphen siehst du oben rechts einige Werte abgebildet. 
 
 Die **`'p'-Statistik`** stellt die Wahrscheinlichkeit dar, dass die beobachtete Differenz zwischen den Verteilungen auf Zufall zurückzuführen ist. Ein '*' nach der Zahl zeigt an, dass sie statistisch unterschiedlich sind (d.h. p<.05, d.h. es besteht eine Wahrscheinlichkeit von weniger als 5%, dass der Unterschied auf Zufall zurückzuführen ist).
 
+Eine andere Möglichkeit über diese Verteilung nachzudenken ist, siehst du im nachfolgenden Bild. Es zeigt die die PID-Error Verteilung um 90Grad gedreht und daneben die PID-Errors als Liniengraphen in lila.
+
+Du siehst das diese Werter als normalisierter summierter Graph der PID-Error-Spur (lila) dargestellt ist.
+
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/PIDerrorDistEG.png" width="400" /><br>
+
+
 ## Graph - PID Error - Verteilung bezogen auf den Input
 Die rechten Graphen zeigt Dir den Durchschnitt (mean) des absoluten PID-Errors über verschiedene Stick-Werte (Also INPUT). Die Motivation für eine Analyse ist, eine  Abhängigkeit zwischen Input-Wert (Gimbal-Stick Bewegung (RCCommand)) und den daraus resultierenden PID-Error zu erkennen. Verwendet wird der absolute Wert des PID-Fehlers, weil sonst der Durchschnitt immer ~Null wäre. 
 
@@ -35,6 +42,7 @@ Tendenziell führt ein größerer Gimbal-Ausschlag auch zu einem höheren PID-Er
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung_Stick_deflection.png" width="400" /><br>
 
 
+https://github.com/bw1129/PIDtoolbox/raw/master/
 
 ## weitere Details Baustelle<br>
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/baustellenzeichen.png" width="250" /><br>
