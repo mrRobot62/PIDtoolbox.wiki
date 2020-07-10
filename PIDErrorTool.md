@@ -21,19 +21,18 @@ Die Linken Graphen zeigen die Verteilung des PID-Erros (getrennt nach den Achsen
 
 <img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung1.png" width="400" /><br>
 
-Um es kurz zu sagen, je **schmaler (enger) die Kurve umso besser ** ist es.
+Um es kurz zu sagen, je **schmaler (enger) die Kurve umso besser** ist es.
 
-In jedem Graphen siehst du oben rechts einige Werte abgebildet. **`s.d ist die Standardabweichung`** und beschreibt, wie hoch die Abweichung gemessen auf den Mittleren PID-Error ist. Das ist eine sehr gute Kennzahl um die Quantifizierung Verteilung oder Breite der Streuung darzustellen. Es gilt **`je kleiner die Zahl`** umso weniger Streuung. **`je kleiner die Zahl deste besser`**
+In jedem der drei Achsen-Graphen siehst du oben rechts einige Werte abgebildet. **`s.d ist die Standardabweichung`** und beschreibt, wie hoch die Abweichung gemessen auf den Mittleren PID-Error ist. Das ist eine sehr gute Kennzahl um die Quantifizierung der Verteilung oder Breite der Streuung darzustellen. Es gilt **`je kleiner die Zahl`** umso weniger Streuung. **`je kleiner die Zahl desto besser`**
 
-Die 'p'-Statistik stellt die Wahrscheinlichkeit dar, dass die beobachtete Differenz zwischen den Verteilungen auf Zufall zurückzuführen ist. Ein '*' nach der Zahl zeigt an, dass sie statistisch unterschiedlich sind (d.h. p<.05, d.h. es besteht eine Wahrscheinlichkeit von weniger als 5%, dass der Unterschied auf Zufall zurückzuführen ist).
+Die **`'p'-Statistik`** stellt die Wahrscheinlichkeit dar, dass die beobachtete Differenz zwischen den Verteilungen auf Zufall zurückzuführen ist. Ein '*' nach der Zahl zeigt an, dass sie statistisch unterschiedlich sind (d.h. p<.05, d.h. es besteht eine Wahrscheinlichkeit von weniger als 5%, dass der Unterschied auf Zufall zurückzuführen ist).
 
 ## Graph - PID Error - Verteilung bezogen auf den Input
-Die rechten Graphen zeigt Dir den Durchschnitt (mean) des absoluten PID-Errors über verschiedene Stick-Werte (Also INPUT). Die Motivation für eine Analyse ist, es die Abhängigkeit zwische Input Wert (Gimbal-Stick Bewegung (RCCommand)) und den daraus resultierenden PID-Error zu erkennen. Verwendet wird der absolute Wert des PID-Fehlers, weil sonst der Durchschnitt immer ~Null wäre. 
+Die rechten Graphen zeigt Dir den Durchschnitt (mean) des absoluten PID-Errors über verschiedene Stick-Werte (Also INPUT). Die Motivation für eine Analyse ist, eine  Abhängigkeit zwischen Input-Wert (Gimbal-Stick Bewegung (RCCommand)) und den daraus resultierenden PID-Error zu erkennen. Verwendet wird der absolute Wert des PID-Fehlers, weil sonst der Durchschnitt immer ~Null wäre. 
 
 Tendenziell führt ein größerer Gimbal-Ausschlag auch zu einem höheren PID-Error, was insbesondere bei Snap-Flips/Snap-Rolls zu erwarten ist. In solchen Fällen eilt der Sollwert dem Gyro-Output schnell voraus.
 
-<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung_Stick_deflection
-.png" width="400" /><br>
+<img src="https://github.com/mrRobot62/PIDtoolbox/blob/master/images/de_img/PIDError_Verteilung_Stick_deflection.png" width="400" /><br>
 
 
 
