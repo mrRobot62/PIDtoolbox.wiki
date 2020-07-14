@@ -77,6 +77,7 @@ Im vollen Umfang bis 1000hz werden diese beide Variablen aus dem Bereich zwische
 
 Im **`<100hz`** Modus, wird **`mean/peak`** aus den Daten zwischen 20-100hz berechnet (also den Bereich der ungewollten Bewegung/Rauschen).
 
+### Phase-Delay
 Zu guter letzt: Oben rechts im Fenster wird der **`Phasen-Delay`** angezeigt - getrennt nach Logfeile A+B. 
 Diese Werte berechnen sich aus den aktuellen Filtereinstellungen aus den aktuellen Logdateien.
 **Bitte beachte:** Diese Berechnung ist eine Schätzung basieren auf eine Kreuzkorrelatoins-Verzögerungstechnik und wird nur über die **Roll-Achse** berechnet (Diese Achse ist in der Regel die Achse mit den größten Modulation im RC-Eingang). Dies ist auch notwendig, denn eine Verzögerung von zwei flachen Signalen kann man nicht sehen.
@@ -85,7 +86,12 @@ Für aussagefähige Ergebnisse muss der Debug-Mode auf GYRO-SCALED gesetzt werde
 
 **Faust-Regel:**: je weniger gefiltert wird, desto geringer der Phasen-Delay. Also je kleiner der angezeigte Delay, desto besser kann Propwash und anderen schwinungsiduzierder turbulenter Luft. Im Idealfall hat Dein Copter eine Gesamtlatzenzzeit von <5ms, ist abhängig von der Art und der Intensität der eingestellten Filter.
 
+Liegt deine Latenzzeit z.B. bei Gyro 3.5ms und DTerm bei 4.5ms - dann ist das zu hoch. Sprich du solltes prüfen ob du an Deinen Filtern etwas verbesserst (also weniger Filtern). Dies ist aber stark davon abhängig wie das Spektogramm in 3D oder 2D aussieht.
 
+**Behalte im Hinterkopf:** Dein Gyro hat eine Latenzzeit, folglich erhält Dein PID-Controller diese Werte erst nach dieser Zeit (verzögert), anschließend kommen der DTermfilter und dann kommt erst die PIDSum. Dies enthält also alle bis dahin aufgetretenen Latenzen. Das Ganze wird dann als Motorsignal an die Motoren (ESC) gesendet.
+im obigen beispiel 3.5+4.5=8ms verzögert.
+
+Einfaches Rechenbeispiel: Dein Copter fliegt 130km/h, dann sind 8ms Verzögerung knappe 30cm die Dein Copter sich fortbewegt hat - mag wenig sein - aber bei 130km/h sind knapp 30cm zu spät reagiert ggf. ein Crash.
 
 ## X/Y Achsen
 **X-Achse** repräsentiert einen prozentualen Wert zwischen 0 und 100 für Throttle oder Motor. Siehe Auswahlbox #XAxis
