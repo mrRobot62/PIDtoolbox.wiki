@@ -1,6 +1,6 @@
 # Spektral-Analyse (Spectral Analyzer)
 `(Stand JULI-2020)`<br><br>
-Eine Sprektral-Analyse führt eine Analyse über einen spektrum an Frequenzen durch. Im Prinzip wird das Frequenzband 0-1000hz aus den Blackbox-Daten extrahiert und als 2D Graph dargestellt.
+Eine Sprektral-Analyse führt eine Analyse über einen spektrum an Frequenzen durch. Im Prinzip wird das Frequenzband 0-1000hz aus den Blackbox-Daten extrahiert und als 2D Graph oder als 3D-Heatmap dargestellt.
 
 Der Spectral-Analyzer wird über den Bunnt **`Spectral-Analyze`** aufgerufen. Nachdem das Fenster geöffnet wurde, muss im ersten Schritt eine Konfiguration (also was soll dargestellt werden) erstellt werden.
 Das Fenster gliedert sich in 4 Spalten mit je drei Graphen
