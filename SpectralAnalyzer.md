@@ -79,7 +79,8 @@ Im **`<100hz`** Modus, wird **`mean/peak`** aus den Daten zwischen 20-100hz bere
 
 ### Phase-Delay
 Zu guter letzt: Oben rechts im Fenster wird der **`Phasen-Delay`** angezeigt - getrennt nach Logfeile A+B. 
-Diese Werte berechnen sich aus den aktuellen Filtereinstellungen aus den aktuellen Logdateien.
+Diese Werte berechnen sich aus den aktuellen Filtereinstellungen aus den aktuellen Logdateien. Hier im Beispiel sieht man das im Logfile B die Latenzzeiten 2.5ms im Gyro und 2.5ms im DTerm sind. Im Gegensatz zum Logfile A mit 3.14 und 2.1ms. Hier ist schon ein Indiz das an den Filtern gearbeitet wurde. Die Gesamtsumme ist geringfügig besser geworden. Eine Gesamt-Latzenzzeit von 5ms ist schon recht gut.
+
 **Bitte beachte:** Diese Berechnung ist eine Schätzung basieren auf eine Kreuzkorrelatoins-Verzögerungstechnik und wird nur über die **Roll-Achse** berechnet (Diese Achse ist in der Regel die Achse mit den größten Modulation im RC-Eingang). Dies ist auch notwendig, denn eine Verzögerung von zwei flachen Signalen kann man nicht sehen.
 
 Für aussagefähige Ergebnisse muss der Debug-Mode auf GYRO-SCALED gesetzt werden.
