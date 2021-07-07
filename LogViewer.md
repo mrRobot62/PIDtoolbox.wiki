@@ -19,7 +19,7 @@ Der Logviewer unterteilt sich in fünf Bereiche, die nachfolgend beschreiben wer
 
 ## Trace-Selection
 Hier kannst du über die Checkboxen einstellen, welche Daten im Graphen angezeigt werden sollen.
-* Gyro (prefilt) : Gyro Rowdaten. Hier siehst du, was Dein Gyro alles an den FC sendet
+* Gyro (prefilt) : Gyro Rohdaten. Hier siehst du, was Dein Gyro alles an den FC sendet
 * Gyro : Gyrodaten gefiltern.
 * P-Term : PID-Daten des P-Terms - sprich P-Error Werte, I-Term : I-Error, D-Term : D-Error
 * D-Term (prefilt) : D-Error Daten ungefiltert
